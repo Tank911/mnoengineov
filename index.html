@@ -1,0 +1,205 @@
+<!DOCTYPE html><html lang="en"><head>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-97902571-3"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'UA-97902571-3');
+    </script>
+
+    <script async="" src="js/adsbygoogle.js"></script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <meta name="description" content="JSON Online Viewer is a fast and simple JSON viewer, formatter, minifier and editor. It offers an easy way to view, edit, format and minify a JSON text.">
+    <meta name="keywords" content="JSON Online Viewer,Online JSON Viewer,JSON Formatter,JSON beautifier,JSON Tree,JSON Viewer,Format JSON,JSON visualizer">
+
+    <title>JSON Online Viewer</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/toastr.min.css">
+    <link rel="stylesheet" href="css/onlineviewer.v3.css">
+    <link rel="icon" href="images/favicon.ico">
+
+    <script src="js/vkbeautify.js"></script>
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/toastr.min.js"></script>
+    <script src="js/ace.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+
+</head>
+
+<body>
+    <div class="modal fade" id="aboutModal" tabindex="-1" role="dialog" aria-labelledby="aboutModalLabel">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
+                    <h4 class="modal-title" id="aboutModalLabel">About</h4>
+                </div>
+                <div class="modal-body">
+                    <strong>JSON Online Viewer</strong> is a fast and simple JSON viewer, formatter,
+                    minifier and editor. It offers an easy way to <strong>view, edit, format and minify a JSON
+                        text</strong>.
+                    <p>
+                    </p><p>
+                        <strong>There are two viewing modes: Text and Tree.</strong> If you paste a copied text to the
+                        empty Text mode, the JSON is automatically parsed, but you can also manually switch between the
+                        two
+                        modes. Each mode has its own buttons.
+                    </p><p>
+                    </p><p>
+                        <strong>You can search the parsed JSON in the Tree mode with the default browser search engine
+                            (Ctrl+F).</strong>
+                        Only visible part of the JSON tree is searched. For searching the entire JSON, the tree
+                        must be fully expanded or you can search it in the Text mode. Text mode uses the high
+                        performance editor: <a href="https://ace.c9.io/" target="_blank"><strong>Ace</strong></a>
+                        (<a href="https://github.com/ajaxorg/ace/blob/master/LICENSE" target="_blank">license</a>).
+                    </p><p>
+                    </p><p>
+                        <strong>Text</strong> mode functions:
+                    </p><ul>
+                        <li><strong>Tree mode (Alt+1)</strong> button shows the tree mode.</li>
+                        <li><strong>Unescape (Alt+2)</strong> button unescapes majority of encodings.</li>
+                        <li><strong>Format (Alt+3)</strong> button beautifies the JSON text.</li>
+                        <li><strong>Minify (Alt+4)</strong> button minifies the JSON text.</li>
+                        <li><strong>Expand all (Alt+5)</strong> button expands all elements.</li>
+                        <li><strong>Collapse all (Alt+6)</strong> button collapses all elements.</li>
+                        <li><strong>Sample (Alt+7)</strong> button puts a sample text into the text area.</li>
+                        <li><strong>Clear (Alt+8)</strong> button erases the text area.</li>
+                        <li><strong>Import</strong> button loads any JSON/text file into the viewer.</li>
+                        <li><strong>Export</strong> button saves current JSON text in the viewer into .json file.</li>
+                    </ul>
+                    <p>
+                    </p><p>
+                        <strong>Tree</strong> mode functions:
+                    </p><ul>
+                        <li><strong>Text mode (Alt+1)</strong> button shows the text mode.</li>
+                        <li><strong>Expand all (Alt+2)</strong> button expands the entire tree. Be aware that if the
+                            JSON is too big this process might take a long time and slow the entire page!</li>
+                        <li><strong>Collapse all (Alt+3)</strong> button collapses the entire tree. The first level is
+                            then expanded.</li>
+                        <li><strong>Expand children (Alt+4)</strong> button expands all children of the selected
+                            element.</li>
+                        <li><strong>Collapse to parent (Alt+5)</strong> button collapses the selected element to its
+                            parent.</li>
+                        <li><strong>Copy key (Alt+6)</strong> button copies the key of the selected element, if
+                            possible.</li>
+                        <li><strong>Copy value (Alt+7)</strong> button copies the value of the selected element, if
+                            possible.</li>
+                    </ul>
+                    <p>
+                    </p><p>
+                        This website uses cookies for traffic monitoring and running ads. If you don't
+                        want to allow cookies, you can disable them in <strong>Privacy settings</strong>.
+                    </p><p>
+                    </p><p>
+                        <strong>All input is processed locally (not by a server)</strong> and it is thus 100% safe and
+                        private.
+                    </p><p>
+                    </p><p>
+                        Internal libraries used:
+                    </p><ul>
+                        <li><a href="https://jquery.com/" target="_blank">jQuery</a> (<a href="https://github.com/jquery/jquery/blob/master/LICENSE.txt" target="_blank">license</a>)</li>
+                        <li><a href="https://getbootstrap.com/" target="_blank">Bootstrap</a> (<a href="https://github.com/twbs/bootstrap/blob/master/LICENSE" target="_blank">license</a>)</li>
+                        <li><a href="https://web.archive.org/web/20170729144500/http://fontawesome.io/" target="_blank">Font Awesome</a> (<a href="https://web.archive.org/web/20170730011910/http://fontawesome.io/license" target="_blank">license</a>)</li>
+                        <li><a href="https://github.com/CodeSeven/toastr" target="_blank">Toastr</a> (<a href="https://github.com/CodeSeven/toastr#license" target="_blank">license</a>)</li>
+                    </ul>
+                    <p>
+                    </p><p>
+                        Check other viewers:
+                    </p><ul>
+                        <li><a href="https://html.onlineviewer.net" target="_blank">HTML Online Viewer</a></li>
+                        <li><a href="https://xml.onlineviewer.net" target="_blank">XML Online Viewer</a></li>
+                        <li><a href="https://css.onlineviewer.net" target="_blank">CSS Online Viewer</a></li>
+                        <li><a href="https://javascript.onlineviewer.net" target="_blank">JavaScript Online Viewer</a>
+                        </li>
+                        <li><a href="https://text.onlineviewer.net" target="_blank">Text Online Viewer</a></li>
+                    </ul>
+                    <p>
+                    </p><p>
+                        <strong>The favicon</strong> is from the <a href="https://github.com/KDE/oxygen-icons" target="_blank">Oxygen Icons</a> set made by <a href="https://www.kde.org/" target="_blank">KDE</a> (<a href="https://github.com/KDE/oxygen-icons/blob/master/COPYING" target="_blank">license</a>)
+                    </p><p>
+                    </p><p>
+                        The tree was inspired by <a href="http://jsonviewer.stack.hu/" target="_blank">Online JSON
+                            Viewer</a>.
+                    </p><p>
+                    </p><p>
+                        If you have any suggestions, please use the following contact email address:
+                        <br><img src="images/email_address.png" alt="contact email address">
+                </p></div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="view">
+        <div id="sidebar" class="sidebar">
+            <h1 class="header"><a href="https://json.onlineviewer.net/" class="linkColor">JSON Online Viewer</a></h1>
+            <div id="textViewButtons">
+                <button id="btnSample" onclick="switchToTreeMode()" class="btn btn-default btn-sm btn-block"><i class="fa fa-tree fa-lg fa-fw"></i> Tree mode</button>
+                <button id="btnClear" onclick="unescapeJson()" class="btn btn-default btn-sm btn-block"><i class="fa fa-list-alt fa-lg fa-fw"></i> Unescape</button>
+                <button id="btnFormat" onclick="formatJson();" class="btn btn-default btn-sm btn-block"><i class="fa fa-indent fa-lg fa-fw"></i> Format</button>
+                <button id="btnMinify" onclick="minifyJson();" class="btn btn-default btn-sm btn-block"><i class="fa fa-outdent fa-lg fa-fw"></i> Minify</button>
+                <button onclick="unfoldAll()" class="btn btn-default btn-sm btn-block"><i class="fa fa-plus-square fa-lg fa-fw"></i> Expand all</button>
+                <button onclick="foldAll();" class="btn btn-default btn-sm btn-block"><i class="fa fa-minus-square fa-lg fa-fw"></i> Collapse all</button>
+                <button id="btnSample" onclick="insertSample()" class="btn btn-default btn-sm btn-block"><i class="fa fa-file-text-o fa-lg fa-fw"></i> Sample</button>
+                <button id="btnClear" onclick="clearTextInput()" class="btn btn-default btn-sm btn-block"><i class="fa fa-file-o fa-lg fa-fw"></i> Clear</button>
+                <button id="btnImport" onclick="importText()" class="btn btn-default btn-sm btn-block"><i class="fa fa-upload fa-lg fa-fw"></i> Import</button>
+                <button id="btnExport" onclick="exportText()" class="btn btn-default btn-sm btn-block"><i class="fa fa-download fa-lg fa-fw"></i> Export</button>
+                <a id="btnSupport" style="margin-top: 21px" href="https://www.paypal.com/donate/?hosted_button_id=YYK4RRVT9A88L" target="_blank" class="btn btn-default btn-sm btn-block">
+                    <i class="fa fa-thumbs-up fa-lg fa-fw"></i> Support the website</a>
+                <input type="file" id="inpImport" onclick="this.value=null;" accept="application/json, text/*" style="display:none">
+            </div>
+            <div id="treeViewButtons" style="display:none">
+                <button id="btnSample" onclick="switchToTextMode()" class="btn btn-default btn-sm btn-block"><i class="fa fa-align-left fa-lg fa-fw"></i> Text mode</button>
+                <button onclick="expandAll(treeView)" class="btn btn-default btn-sm btn-block"><i class="fa fa-plus-square fa-lg fa-fw"></i> Expand all</button>
+                <button onclick="collapseAll(treeView);" class="btn btn-default btn-sm btn-block"><i class="fa fa-minus-square fa-lg fa-fw"></i> Collapse all</button>
+                <button onclick="expandAllChildren(treeView);" class="btn btn-default btn-sm btn-block"><i class="fa fa-plus-square-o fa-lg fa-fw"></i> Expand children </button>
+                <button onclick="collapseToParent();" class="btn btn-default btn-sm btn-block"><i class="fa fa-minus-square-o fa-lg fa-fw"></i> Collapse to parent</button>
+                <button onclick="copyKey()" class="btn btn-default btn-sm btn-block"><i class="fa fa-copy fa-lg fa-fw"></i>
+                    Copy key</button>
+                <button onclick="copyValue();" class="btn btn-default btn-sm btn-block"><i class="fa fa-copy fa-lg fa-fw"></i> Copy value</button>
+                <a id="btnSupport" style="margin-top: 21px" href="https://www.paypal.com/donate/?hosted_button_id=YYK4RRVT9A88L" target="_blank" class="btn btn-default btn-sm btn-block">
+                    <i class="fa fa-thumbs-up fa-lg fa-fw"></i> Support the website</a>
+            </div>
+            <div id="aboutButtons">
+                <button style="margin-bottom: 5px; margin-top: 5px;" id="btnCookies" onclick="googlefc.callbackQueue.push(googlefc.showRevocationMessage)" class="btn btn-default btn-sm btn-block"><i class="fa fa-shield fa-lg fa-fw"></i> Privacy
+                    settings</button>
+                <div id="aboutButton" data-toggle="modal" data-target="#aboutModal">
+                    <button id="btnAbout" class="btn btn-default btn-sm btn-block"><i class="fa fa-question-circle-o fa-lg fa-fw"></i> About</button>
+                </div>
+                <div class="copyrightText">
+                    <span id="copyright"></span> <a id="copyrightName" href="https://www.onlineviewer.net">OnlineViewer.net</a><br>
+                </div>
+            </div>
+        </div>
+        <div id="content">
+            <div id="textViewFull">
+                <div id="editor">Put your JSON text here</div>
+            </div>
+            <div id="treeView" class="treeView" style="display:none;"></div>
+        </div>
+        <div id="rightsidebar">
+
+        </div>
+        <div id="leftbottomabs" style="position:absolute;bottom:6px;left:0px;width:200px;height:200px;background-color: #333;z-index: 20;">
+            <script async="" src="js/adsbygoogle.js"></script>
+            <!-- Sidebar bottom -->
+            <ins class="adsbygoogle" style="display:inline-block;width:200px;height:200px" data-ad-client="ca-pub-4523112948468173" data-ad-slot="4008251510"></ins>
+            <script>
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+        </div>
+    </div>
+    <script>
+        var pageType = 'JSON';
+    </script>
+    <script src="js/onlineviewer.min.v5.js"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6375e85a94f14bd',t:'MTc5NjE4MzQ0NQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6375e85a94f14bd',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; visibility: hidden;"></iframe>
+
+</body></html>
